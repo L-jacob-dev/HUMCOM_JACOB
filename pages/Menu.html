@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | Premium Coffee & Brew</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="navbar">
+    <a class="brand" href="../index.html">
+        <img src="../images/logo.png" alt="Coffee logo">
+        <span>PREMIUM COFFEE &amp; BREW</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="About.html">About Us</a>
+        <a href="Menu.html">Menu</a>
+        <a href="Gallery.html">Gallery</a>
+        <a href="Services.html">Services</a>
+        <a href="Promotions.html">Promotions</a>
+        <a href="Contact.html">Contact</a>
+    </nav>
+</header>
+<main>
+<section id="menu" class="menu section">
+
+    <h2>MENU</h2>
+
+    <h3 class="category">COFFEE</h3>
+
+    <div class="coffee-grid">
+
+        <article>
+            <details class="product-picker" data-name="Espresso" data-price="150.00">
+                <summary>
+                <img src="../images/espre.png" alt="Espresso">
+                <h3>Espresso</h3>
+                <strong>PRICE: 150.00</strong>
+                </summary>
+                <div class="quantity-panel">
+                    <p class="quantity-product">Espresso</p>
+                    <p class="quantity-unit-price">Price per cup: 150.00</p>
+                    <div class="quantity-controls">
+                        <button class="quantity-control" type="button" data-quantity-change="-1" aria-label="Decrease Espresso quantity">-</button>
+                        <input class="quantity-input" type="number" min="1" step="1" value="1" aria-label="Quantity of Espresso">
+                        <button class="quantity-control" type="button" data-quantity-change="1" aria-label="Increase Espresso quantity">+</button>
+                    </div>
+                    <p class="quantity-total-row">Total: <output class="quantity-total" aria-live="polite">150.00</output></p>
+                    <button class="place-order" type="button">PLACE ORDER</button>
+                </div>
+            </details>
+        </article>
+
+        <article>
+            <details class="product-picker" data-name="Iced Mocha" data-price="150.00">
+                <summary>
+                <img src="../images/iced.png" alt="Iced Mocha">
+                <h3>Iced Mocha</h3>
+                <strong>PRICE: 150.00</strong>
+                </summary>
+                <div class="quantity-panel">
+                    <p class="quantity-product">Iced Mocha</p>
+                    <p class="quantity-unit-price">Price per cup: 150.00</p>
+                    <div class="quantity-controls">
+                        <button class="quantity-control" type="button" data-quantity-change="-1" aria-label="Decrease Iced Mocha quantity">-</button>
+                        <input class="quantity-input" type="number" min="1" step="1" value="1" aria-label="Quantity of Iced Mocha">
+                        <button class="quantity-control" type="button" data-quantity-change="1" aria-label="Increase Iced Mocha quantity">+</button>
+                    </div>
+                    <p class="quantity-total-row">Total: <output class="quantity-total" aria-live="polite">150.00</output></p>
+                    <button class="place-order" type="button">PLACE ORDER</button>
+                </div>
+            </details>
+        </article>
+
+        <article>
+            <details class="product-picker" data-name="Vanilla Latte" data-price="150.00">
+                <summary>
+                <img src="../images/va.png" alt="Vanilla Latte">
+                <h3>Vanilla Latte</h3>
+                <strong>PRICE: 150.00</strong>
+                </summary>
+                <div class="quantity-panel">
+                    <p class="quantity-product">Vanilla Latte</p>
+                    <p class="quantity-unit-price">Price per cup: 150.00</p>
+                    <div class="quantity-controls">
+                        <button class="quantity-control" type="button" data-quantity-change="-1" aria-label="Decrease Vanilla Latte quantity">-</button>
+                        <input class="quantity-input" type="number" min="1" step="1" value="1" aria-label="Quantity of Vanilla Latte">
+                        <button class="quantity-control" type="button" data-quantity-change="1" aria-label="Increase Vanilla Latte quantity">+</button>
+                    </div>
+                    <p class="quantity-total-row">Total: <output class="quantity-total" aria-live="polite">150.00</output></p>
+                    <button class="place-order" type="button">PLACE ORDER</button>
+                </div>
+            </details>
+        </article>
+
+        <article>
+            <details class="product-picker" data-name="Cappuccino" data-price="150.00">
+                <summary>
+                <img src="../images/cap.png" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <strong>PRICE: 150.00</strong>
+                </summary>
+                <div class="quantity-panel">
+                    <p class="quantity-product">Cappuccino</p>
+                    <p class="quantity-unit-price">Price per cup: 150.00</p>
+                    <div class="quantity-controls">
+                        <button class="quantity-control" type="button" data-quantity-change="-1" aria-label="Decrease Cappuccino quantity">-</button>
+                        <input class="quantity-input" type="number" min="1" step="1" value="1" aria-label="Quantity of Cappuccino">
+                        <button class="quantity-control" type="button" data-quantity-change="1" aria-label="Increase Cappuccino quantity">+</button>
+                    </div>
+                    <p class="quantity-total-row">Total: <output class="quantity-total" aria-live="polite">150.00</output></p>
+                    <button class="place-order" type="button">PLACE ORDER</button>
+                </div>
+            </details>
+        </article>
+
+    </div>
+
+    <h3 class="category noncoffee-title">NON - COFFEE</h3>
+
+    <div class="noncoffee-grid">
+
+        <article>
+            <details class="product-picker" data-name="Hot Chocolate" data-price="150.00">
+                <summary>
+                <img src="../images/cho.png" alt="Hot Chocolate">
+                <h3>Hot Chocolate</h3>
+                <strong>PRICE: 150.00</strong>
+                </summary>
+                <div class="quantity-panel">
+                    <p class="quantity-product">Hot Chocolate</p>
+                    <p class="quantity-unit-price">Price per cup: 150.00</p>
+                    <div class="quantity-controls">
+                        <button class="quantity-control" type="button" data-quantity-change="-1" aria-label="Decrease Hot Chocolate quantity">-</button>
+                        <input class="quantity-input" type="number" min="1" step="1" value="1" aria-label="Quantity of Hot Chocolate">
+                        <button class="quantity-control" type="button" data-quantity-change="1" aria-label="Increase Hot Chocolate quantity">+</button>
+                    </div>
+                    <p class="quantity-total-row">Total: <output class="quantity-total" aria-live="polite">150.00</output></p>
+                    <button class="place-order" type="button">PLACE ORDER</button>
+                </div>
+            </details>
+        </article>
+
+        <article>
+            <details class="product-picker" data-name="Chai Tea Latte" data-price="150.00">
+                <summary>
+                <img src="../images/chai.png" alt="Chai Tea Latte">
+                <h3>Chai Tea Latte</h3>
+                <strong>PRICE: 150.00</strong>
+                </summary>
+                <div class="quantity-panel">
+                    <p class="quantity-product">Chai Tea Latte</p>
+                    <p class="quantity-unit-price">Price per cup: 150.00</p>
+                    <div class="quantity-controls">
+                        <button class="quantity-control" type="button" data-quantity-change="-1" aria-label="Decrease Chai Tea Latte quantity">-</button>
+                        <input class="quantity-input" type="number" min="1" step="1" value="1" aria-label="Quantity of Chai Tea Latte">
+                        <button class="quantity-control" type="button" data-quantity-change="1" aria-label="Increase Chai Tea Latte quantity">+</button>
+                    </div>
+                    <p class="quantity-total-row">Total: <output class="quantity-total" aria-live="polite">150.00</output></p>
+                    <button class="place-order" type="button">PLACE ORDER</button>
+                </div>
+            </details>
+        </article>
+
+    </div>
+
+</section>
+<section id="order-confirmation" class="order-confirmation" aria-labelledby="confirmation-title" aria-live="polite" hidden>
+    <div class="confirmation-card">
+        <h2 id="confirmation-title" tabindex="-1">Thank You for Ordering!</h2>
+        <p class="confirmation-message">Your order has been successfully placed.</p>
+        <dl class="order-details">
+            <div>
+                <dt>Product Name</dt>
+                <dd data-order-product></dd>
+            </div>
+            <div>
+                <dt>Quantity</dt>
+                <dd data-order-quantity></dd>
+            </div>
+            <div>
+                <dt>Price per Cup</dt>
+                <dd data-order-price></dd>
+            </div>
+            <div>
+                <dt>Total Price</dt>
+                <dd data-order-total></dd>
+            </div>
+        </dl>
+        <button class="back-to-menu" type="button">Back to Menu</button>
+    </div>
+</section>
+</main>
+<footer>
+    PREMIUM COFFEE &amp; BREW
+</footer>
+<script>
+document.querySelectorAll(".product-picker").forEach((product) => {
+    const quantityInput = product.querySelector(".quantity-input");
+    const totalOutput = product.querySelector(".quantity-total");
+    const productName = product.dataset.name;
+    const unitPrice = Number(product.dataset.price);
+
+    const updateTotal = () => {
+        const quantity = Number(quantityInput.value);
+        if (!Number.isInteger(quantity) || quantity < 1) {
+            totalOutput.textContent = productName + ": enter a quantity of 1 or more";
+            return;
+        }
+        totalOutput.textContent = (unitPrice * quantity).toFixed(2);
+    };
+
+    const showConfirmation = () => {
+        const quantity = Number(quantityInput.value);
+        if (!Number.isInteger(quantity) || quantity < 1) {
+            quantityInput.reportValidity();
+            return;
+        }
+
+        document.querySelector("[data-order-product]").textContent = productName;
+        document.querySelector("[data-order-quantity]").textContent = String(quantity);
+        document.querySelector("[data-order-price]").textContent = unitPrice.toFixed(2);
+        document.querySelector("[data-order-total]").textContent = (unitPrice * quantity).toFixed(2);
+        document.querySelectorAll(".product-picker").forEach((picker) => {
+            picker.open = false;
+        });
+        document.querySelector("#menu").hidden = true;
+        document.querySelector("#order-confirmation").hidden = false;
+        document.querySelector("#confirmation-title").focus();
+    };
+
+    product.addEventListener("click", (event) => {
+        const orderButton = event.target.closest(".place-order");
+        if (orderButton) {
+            showConfirmation();
+            return;
+        }
+
+        const quantityButton = event.target.closest("[data-quantity-change]");
+        if (quantityButton) {
+            const change = Number(quantityButton.dataset.quantityChange);
+            const currentQuantity = Number(quantityInput.value) || 1;
+            quantityInput.value = String(Math.max(1, currentQuantity + change));
+            updateTotal();
+            quantityInput.focus();
+        }
+    });
+
+    quantityInput.addEventListener("input", updateTotal);
+    quantityInput.addEventListener("change", () => {
+        const quantity = Number(quantityInput.value);
+        quantityInput.value = String(Number.isInteger(quantity) && quantity >= 1 ? quantity : 1);
+        updateTotal();
+    });
+
+    updateTotal();
+});
+
+document.querySelector(".back-to-menu").addEventListener("click", () => {
+    const menu = document.querySelector("#menu");
+    const confirmation = document.querySelector("#order-confirmation");
+    confirmation.hidden = true;
+    menu.hidden = false;
+    const openProduct = document.querySelector(".product-picker[open]");
+    if (openProduct) {
+        openProduct.scrollIntoView({ behavior: "smooth", block: "center" });
+        openProduct.querySelector("summary").focus();
+    }
+});
+</script>
+</body>
+</html>
